@@ -1,0 +1,9 @@
+# dsh-ledger-tag 的 DSH bundle 清单：安装时由 DSH 读取并插入下面的插件条目。
+- insert:
+    - id: ledger
+      name: dsh-ledger-tag
+      inject:
+        - systemPrompt
+        - tools
+      config:
+        dirName: .ledger

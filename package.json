@@ -1,0 +1,58 @@
+{
+  "name": "dsh-ledger-tag",
+  "version": "0.2.1",
+  "description": "An append-only conclusion ledger for DSH: evidence-checked entries with source and conditions, void/supersede tracking, tag vocabulary, glossary gate, injected status card and lessons",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./store": "./src/store/index.js",
+    "./validate": "./src/validate/index.js",
+    "./inject": "./src/inject/index.js",
+    "./render": "./src/render/index.js",
+    "./tools": "./src/tools/index.js",
+    "./i18n": "./src/i18n/index.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "minjie703-lab",
+  "license": "MIT",
+  "homepage": "https://github.com/minjie703-lab/dsh-ledger-tag#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/minjie703-lab/dsh-ledger-tag.git"
+  },
+  "bugs": {
+    "url": "https://github.com/minjie703-lab/dsh-ledger-tag/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "ledger",
+    "conclusion-ledger",
+    "evidence",
+    "project-memory"
+  ],
+  "files": [
+    "src/",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.1 || >=0.2.2-rc.1",
+    "@deepseek-ai/schemastery": ">=3.18.5-alpha.1 || >=3.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
